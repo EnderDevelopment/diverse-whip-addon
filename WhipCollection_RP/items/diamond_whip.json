@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "whip:diamond_whip",
+      "menu_category": { "category": "equipment", "group": "itemGroup.name.sword" }
+    },
+    "components": {
+      "minecraft:display_name": { "value": "Diamond Whip" },
+      "minecraft:icon": { "texture": "diamond_whip" }
+    }
+  }
+}

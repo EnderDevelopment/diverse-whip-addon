@@ -1,0 +1,11 @@
+{
+  "resource_pack_name": "WhipCollection_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "wooden_whip": { "textures": "textures/items/wooden_whip" },
+    "stone_whip": { "textures": "textures/items/stone_whip" },
+    "copper_whip": { "textures": "textures/items/copper_whip" },
+    "golden_whip": { "textures": "textures/items/golden_whip" },
+    "diamond_whip": { "textures": "textures/items/diamond_whip" }
+  }
+}

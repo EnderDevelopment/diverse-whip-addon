@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "whip:copper_whip",
+      "menu_category": { "category": "equipment", "group": "itemGroup.name.sword" }
+    },
+    "components": {
+      "minecraft:display_name": { "value": "Copper Whip" },
+      "minecraft:icon": { "texture": "copper_whip" }
+    }
+  }
+}
